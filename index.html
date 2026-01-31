@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">My Company</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Our Profile</a></li>
+                <li><a href="#headquarters">Headquarters</a></li>
+                <li><a href="#message">Message Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <h1>Hi <span id="userName">Guest</span>, Welcome to Website</h1>
+            <p>This website is used for company profile</p>
+        </div>
+    </section>
+
+    <!-- Our Profile Section -->
+    <section id="profile" class="profile-section">
+        <div class="container">
+            <h2>Our Profile</h2>
+            
+            <!-- Photo Banner -->
+            <div class="photo-banner">
+                <img src="images/company profile.png"  alt="companyprofile"/>
+            </div>
+
+            <!-- About the Company -->
+            <div class="about-company">
+                <h3>About the Company</h3>
+                <p>
+                    We are a leading technology company dedicated to providing innovative solutions 
+                    for businesses worldwide. With over 10 years of experience, we have helped 
+                    thousands of clients achieve their digital transformation goals. Our team of 
+                    expert professionals is committed to delivering excellence in every project 
+                    we undertake.
+                </p>
+            </div>
+
+            <!-- Vision and Mission -->
+            <div class="vision-mission">
+                <div class="vision">
+                    <h3>Our Vision</h3>
+                    <p>
+                        To be the world's most trusted technology partner, empowering businesses 
+                        to thrive in the digital age through innovative solutions and exceptional service.
+                    </p>
+                </div>
+                <div class="mission">
+                    <h3>Our Mission</h3>
+                    <p>
+                        We strive to deliver cutting-edge technology solutions that transform businesses, 
+                        enhance productivity, and create lasting value for our clients. We are committed 
+                        to fostering innovation, maintaining the highest standards of quality, and 
+                        building long-term partnerships based on trust and mutual success.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Headquarter Section -->
+    <section id="headquarters" class="headquarters-section">
+        <div class="container">
+            <h2>Our Headquarter</h2>
+            <div class="team-members">
+                <div class="member">
+                    <div class="member-photo">
+                        <img src="https://via.placeholder.com/150/4a90e2/ffffff?text=JD" alt="John Doe">
+                    </div>
+                    <h4>John Doe</h4>
+                    <p>CEO</p>
+                </div>
+                <div class="member">
+                    <div class="member-photo">
+                        <img src="https://via.placeholder.com/150/e74c3c/ffffff?text=JS" alt="Jane Smith">
+                    </div>
+                    <h4>Jane Smith</h4>
+                    <p>CTO</p>
+                </div>
+                <div class="member">
+                    <div class="member-photo">
+                        <img src="https://via.placeholder.com/150/2ecc71/ffffff?text=MB" alt="Mike Brown">
+                    </div>
+                    <h4>Mike Brown</h4>
+                    <p>CFO</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section id="message" class="message-section">
+        <div class="container">
+            <h2>Message Us</h2>
+            <div class="message-content">
+                <div class="form-container">
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+
+                <div class="form-output">
+                    <h3>Current Value:</h3>
+                    <div id="output">
+                        <p><strong>Name:</strong> <span id="outputName">-</span></p>
+                        <p><strong>Email:</strong> <span id="outputEmail">-</span></p>
+                        <p><strong>Phone Number:</strong> <span id="outputPhone">-</span></p>
+                        <p><strong>Message:</strong> <span id="outputMessage">-</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 My Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
